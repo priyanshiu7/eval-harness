@@ -1,0 +1,5 @@
+# Core harness has zero dependencies beyond the standard library.
+# Install these only if you want to use a real provider:
+
+anthropic>=0.40.0   # for --provider anthropic
+openai>=1.50.0      # for --provider openai
